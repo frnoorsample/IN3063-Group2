@@ -4,7 +4,7 @@ import numpy as np
 # Stochastic Gradient Descent (SGD)
 class SGD:
     def __init__(self, lr=0.01):
-        # Set the learning rate, which controls the size of each update
+        # Set the learning rate (controls size of each update)
         self.lr = lr
 
     def step(self, params, grads):
